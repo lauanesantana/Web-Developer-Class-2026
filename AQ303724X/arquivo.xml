@@ -1,0 +1,8 @@
+<raiz>
+    <pai_A atributo1="valor" atributo2="valor">
+        <filho_A atributo1="valor" atributo2="valor">
+            <neto_A atributo1="valor" atributo2="valor">conteudo</neto_A>
+            <neto_A2 atributo1="valor" atributo2="valor"/>
+        </filho_A>
+    </pai_A>
+</raiz>
